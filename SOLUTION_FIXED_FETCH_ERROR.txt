@@ -1,0 +1,109 @@
+============================================================
+  SOLUTION FOR "Failed to fetch" ERROR
+============================================================
+
+PROBLEM:
+--------
+You see: "Analysis failed: Failed to fetch"
+when clicking "Analyze Media Bias"
+
+CAUSE:
+------
+The backend server is NOT running!
+The web page (frontend) needs to connect to a server to analyze articles.
+
+SOLUTION:
+---------
+
+✅ OPTION 1: EASIEST - Use the Batch File
+
+1. Double-click: START_AND_OPEN.bat
+2. Wait for server to start (about 7 seconds)
+3. Browser will open automatically
+4. Try analyzing articles - IT WILL WORK NOW!
+
+
+✅ OPTION 2: Manual Steps
+
+Step 1: Start the Server
+-------------------------
+Open a NEW Command Prompt / Terminal window and run:
+
+    py -3 media_bias_analyzer.py
+
+You should see:
+    * Running on http://127.0.0.1:5000
+    * Debug mode: on
+
+⚠️ IMPORTANT: Keep this window OPEN!
+
+
+Step 2: Open the Web Interface
+-------------------------------
+1. Open media_bias_frontend.html in your browser
+2. Upload your articles
+3. Click "Analyze Media Bias"
+4. IT WILL WORK!
+
+
+Step 3: Test the Connection
+----------------------------
+Before analyzing, test if server is running:
+Open in browser: http://127.0.0.1:5000/health
+
+If you see JSON data → Server is running ✅
+If you see error → Server is NOT running ❌
+
+
+IMPORTANT NOTES:
+----------------
+1. The server MUST be running in a terminal window
+2. Keep that terminal window OPEN while using the system
+3. If you close the server window, you'll get the error again
+4. You need TWO things running:
+   - Backend server (terminal window)
+   - Frontend (web browser)
+
+
+TROUBLESHOOTING:
+----------------
+If server won't start:
+
+1. Check Python is installed:
+   Run: py -3 --version
+
+2. Install dependencies:
+   Run: pip install Flask Flask-Cors vaderSentiment
+
+3. Port 5000 in use?
+   - Close other apps using port 5000
+   - Or change port in media_bias_analyzer.py
+
+4. Still having issues?
+   - Check the server window for error messages
+   - Make sure no firewall is blocking
+
+
+QUICK TEST:
+-----------
+Once server is running, test it:
+1. Open browser
+2. Go to: http://127.0.0.1:5000/health
+3. You should see server status (JSON)
+
+If this works → Server is ready!
+If this fails → Server is not running
+
+
+SUMMARY:
+--------
+✅ Run: START_AND_OPEN.bat (easiest way)
+✅ Or manually: py -3 media_bias_analyzer.py
+✅ Keep server window open
+✅ Then use the web interface
+
+The error happens because the server isn't running.
+Once you start it, everything will work!
+
+============================================================
+

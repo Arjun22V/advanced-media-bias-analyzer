@@ -1,0 +1,162 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          🚀 MEDIA BIAS ANALYZER - START HERE 🚀              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  METHOD 1: EASIEST WAY (Recommended)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Find this file: START_AND_OPEN.bat
+  2. Double-click it
+  3. Wait 7 seconds
+  4. Browser opens automatically
+  5. Upload your articles and analyze!
+
+  ✅ That's it! Super easy!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  METHOD 2: MANUAL STEPS (Step-by-Step)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  STEP 1: Open Command Prompt
+  ────────────────────────────
+  • Press: Windows Key + R
+  • Type: cmd
+  • Press: Enter
+
+
+  STEP 2: Copy This Command (Line 1)
+  ───────────────────────────────────
+  Copy the entire line below and paste it:
+
+      cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+  Press Enter
+
+
+  STEP 3: Copy This Command (Line 2) - First Time Only
+  ────────────────────────────────────────────────────────
+  Copy the entire line below and paste it:
+
+      pip install Flask Flask-Cors vaderSentiment
+
+  Press Enter
+  Wait for installation to finish (takes 1-2 minutes)
+
+
+  STEP 4: Copy This Command (Line 3)
+  ───────────────────────────────────
+  Copy the entire line below and paste it:
+
+      py -3 media_bias_analyzer.py
+
+  Press Enter
+
+  You should see:
+      * Running on http://127.0.0.1:5000
+
+  ⚠️  IMPORTANT: Keep this window open!
+
+
+  STEP 5: Open Web Interface
+  ──────────────────────────
+  • Go to your project folder
+  • Double-click: media_bias_frontend.html
+  • It opens in your browser
+
+
+  STEP 6: Use the System
+  ──────────────────────
+  1. Upload your article files (drag & drop)
+  2. Click "Analyze Media Bias"
+  3. View your results!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ALL COMMANDS TO COPY & PASTE (In Order)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Line 1:
+  ───────
+  cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+  Line 2 (First time only):
+  ──────────────────────────
+  pip install Flask Flask-Cors vaderSentiment
+
+  Line 3:
+  ───────
+  py -3 media_bias_analyzer.py
+
+  Then open media_bias_frontend.html in your browser!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  CHECK IF IT'S WORKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Open your browser and type this URL:
+      http://127.0.0.1:5000/health
+
+  ✅ If you see JSON data → Server is running! Perfect!
+  ❌ If you see error → Server is not running. Start it again.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK FIXES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Problem: "py is not recognized"
+  Solution: Try this instead:
+      python media_bias_analyzer.py
+
+  Problem: "No module named 'flask'"
+  Solution: Install packages:
+      pip install Flask Flask-Cors vaderSentiment
+
+  Problem: Getting "Failed to fetch" error
+  Solution: Make sure server is running! Look for the window 
+            showing "Running on http://127.0.0.1:5000"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  IMPORTANT REMINDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ Server MUST be running in a terminal window
+  ✅ Keep the server window OPEN while using the system
+  ✅ Two things need to be running:
+     • Backend server (terminal window)
+     • Frontend (web browser)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  EASIEST: Double-click START_AND_OPEN.bat
+
+  MANUAL: 
+  1. Open Command Prompt
+  2. Run: cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+  3. Run: pip install Flask Flask-Cors vaderSentiment (first time)
+  4. Run: py -3 media_bias_analyzer.py
+  5. Open media_bias_frontend.html in browser
+  6. Upload articles and analyze!
+
+
+  🎉 That's all! Good luck! 🎉
+
+
+╔══════════════════════════════════════════════════════════════╗
+║                  Need More Help?                              ║
+║  Check these files:                                           ║
+║  • HOW_TO_RUN.md - Detailed guide                             ║
+║  • SIMPLE_STEPS.txt - Quick reference                         ║
+║  • TROUBLESHOOTING.md - Fix common problems                   ║
+╚══════════════════════════════════════════════════════════════╝
+

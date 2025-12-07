@@ -1,0 +1,89 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          ❌ ERROR: Cannot connect to server                  ║
+║          ✅ SOLUTION: Start the server NOW                   ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK FIX - DO THIS NOW:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  METHOD 1: EASIEST (Double-Click)
+  ────────────────────────────────
+  1. Find this file: START_SERVER_NOW.bat
+  2. Double-click it
+  3. A new window opens showing the server starting
+  4. Wait for: "* Running on http://127.0.0.1:5000"
+  5. Keep that window OPEN!
+  6. Go back to browser and try analyzing again
+
+
+  METHOD 2: Manual Steps
+  ──────────────────────
+  Step 1: Open Command Prompt
+  • Press: Windows Key + R
+  • Type: cmd
+  • Press: Enter
+
+  Step 2: Copy and paste this command:
+  ────────────────────────────────────
+      cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+  
+  Press: Enter
+
+  Step 3: Copy and paste this command:
+  ────────────────────────────────────
+      py -3 media_bias_analyzer.py
+  
+  Press: Enter
+
+  Step 4: Wait for server to start
+  ────────────────────────────────
+  You should see:
+      * Running on http://127.0.0.1:5000
+  
+  ✅ Server is running!
+
+  Step 5: Keep window open
+  ────────────────────────
+  ⚠️  IMPORTANT: Don't close this window!
+      Keep it open while using the system.
+
+  Step 6: Try again
+  ─────────────────
+  • Go back to your browser
+  • Refresh the page (F5)
+  • Upload articles
+  • Click "Analyze Media Bias"
+  • It should work now! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ALL COMMANDS (Copy-Paste):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Command 1:
+  cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+  Command 2:
+  py -3 media_bias_analyzer.py
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  VERIFY SERVER IS RUNNING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Open browser and go to:
+      http://127.0.0.1:5000/health
+
+  ✅ See JSON → Server is running!
+  ❌ See error → Server is NOT running (start it again)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The server MUST be running for the web interface to work!
+Once it's running, everything will work perfectly! 🎉
+

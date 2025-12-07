@@ -1,0 +1,181 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     ❌ ERROR: "Cannot connect to server"                    ║
+║     ✅ SOLUTION: Start the server NOW                        ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK FIX - DO THIS NOW:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  OPTION 1: Double-Click Batch File (EASIEST)
+  ────────────────────────────────────────────
+  1. Find this file: START_SERVER_NOW.bat
+  2. Double-click it
+  3. A window will open showing the server starting
+  4. Wait for: "* Running on http://127.0.0.1:5000"
+  5. Keep that window open!
+  6. Go back to your browser and try analyzing again
+
+
+  OPTION 2: Use Command Prompt (MANUAL)
+  ──────────────────────────────────────
+  1. Open Command Prompt (Windows Key + R, type "cmd", Enter)
+  2. Copy and paste this command:
+
+      cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+  3. Press Enter
+
+  4. Copy and paste this command:
+
+      py -3 media_bias_analyzer.py
+
+  5. Press Enter
+
+  6. Wait for: "* Running on http://127.0.0.1:5000"
+
+  7. Keep this window open!
+
+  8. Go back to your browser and try analyzing again
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP-BY-STEP VISUAL GUIDE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  STEP 1: Open Command Prompt
+  ───────────────────────────
+  • Press: Windows Key + R
+  • Type: cmd
+  • Press: Enter
+
+
+  STEP 2: Go to Project Folder
+  ────────────────────────────
+  Copy this line and paste in Command Prompt:
+
+      cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+  Press: Enter
+
+
+  STEP 3: Start the Server
+  ────────────────────────
+  Copy this line and paste in Command Prompt:
+
+      py -3 media_bias_analyzer.py
+
+  Press: Enter
+
+
+  STEP 4: Wait for Server to Start
+  ─────────────────────────────────
+  You should see:
+      * Running on http://127.0.0.1:5000
+      * Debug mode: on
+
+  ✅ Server is now running!
+
+
+  STEP 5: Keep Window Open
+  ────────────────────────
+  ⚠️  IMPORTANT: Don't close this Command Prompt window!
+      The server needs to keep running.
+
+
+  STEP 6: Try Again in Browser
+  ─────────────────────────────
+  • Go back to your web browser
+  • Refresh the page (F5)
+  • Upload your articles again
+  • Click "Analyze Media Bias"
+  • It should work now! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ALL COMMANDS TO COPY-PASTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Command 1:
+  cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+  Command 2:
+  py -3 media_bias_analyzer.py
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  CHECK IF SERVER IS RUNNING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Open your browser and go to:
+      http://127.0.0.1:5000/health
+
+  ✅ If you see JSON data → Server is running! Perfect!
+  ❌ If you see error → Server is not running. Start it again.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  COMMON PROBLEMS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Problem: "py is not recognized"
+  ───────────────────────────────
+  Solution: Try this instead:
+      python media_bias_analyzer.py
+
+
+  Problem: "No module named 'flask'"
+  ──────────────────────────────────
+  Solution: First install packages:
+      pip install Flask Flask-Cors vaderSentiment
+
+  Then start server:
+      py -3 media_bias_analyzer.py
+
+
+  Problem: "Port 5000 already in use"
+  ───────────────────────────────────
+  Solution: 
+  • Close other applications using port 5000
+  • Or restart your computer
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  WHAT YOU NEED TO SEE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  In the Command Prompt window, you should see:
+
+      * Running on http://127.0.0.1:5000
+      * Debug mode: on
+
+  This means the server is running!
+
+  ⚠️  Keep this window open while using the system!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SUMMARY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Double-click: START_SERVER_NOW.bat
+     OR
+     Run: py -3 media_bias_analyzer.py in Command Prompt
+
+  2. Wait for: "* Running on http://127.0.0.1:5000"
+
+  3. Keep that window open!
+
+  4. Go back to browser and try analyzing again
+
+  5. It should work now! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The error happens because the server isn't running.
+Once you start it, everything will work perfectly! 🎉
+

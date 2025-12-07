@@ -1,0 +1,140 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   ❌ ERROR: ModuleNotFoundError: No module named 'flask'    ║
+║   ✅ SOLUTION: Install Required Packages                    ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK FIX - INSTALL PACKAGES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  METHOD 1: Use Batch File (EASIEST)
+  ───────────────────────────────────
+  1. Double-click: INSTALL_DEPENDENCIES.bat
+  2. Wait for installation to complete
+  3. Then run: py -3 media_bias_analyzer.py
+
+
+  METHOD 2: Manual Installation
+  ─────────────────────────────
+  In your Command Prompt, copy and paste this command:
+
+      pip install Flask Flask-Cors vaderSentiment
+
+  Press Enter and wait for installation.
+
+
+  METHOD 3: Install All Packages
+  ───────────────────────────────
+  Double-click: INSTALL_ALL_PACKAGES.bat
+
+  OR run in Command Prompt:
+
+      pip install -r requirements.txt
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP-BY-STEP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  STEP 1: Open Command Prompt
+  ───────────────────────────
+  (You already have it open)
+
+
+  STEP 2: Install Packages
+  ────────────────────────
+  Copy and paste this command:
+
+      pip install Flask Flask-Cors vaderSentiment
+
+  Press Enter
+
+  Wait for installation (1-2 minutes)
+
+
+  STEP 3: Verify Installation
+  ───────────────────────────
+  You should see:
+      Successfully installed Flask-x.x.x Flask-Cors-x.x.x vaderSentiment-x.x.x
+
+
+  STEP 4: Start Server
+  ────────────────────
+  After installation completes, run:
+
+      py -3 media_bias_analyzer.py
+
+  Now it should work! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  COMMON ISSUES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Problem: "pip is not recognized"
+  ────────────────────────────────
+  Solution: Try:
+      python -m pip install Flask Flask-Cors vaderSentiment
+
+  OR:
+
+      py -3 -m pip install Flask Flask-Cors vaderSentiment
+
+
+  Problem: "Permission denied" or "Access denied"
+  ───────────────────────────────────────────────
+  Solution: Run Command Prompt as Administrator:
+  1. Right-click Command Prompt
+  2. Select "Run as administrator"
+  3. Try installation again
+
+
+  Problem: Installation is very slow
+  ──────────────────────────────────
+  Solution: This is normal for first-time installation.
+            Wait for it to complete.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ALL COMMANDS TO COPY-PASTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Command 1: Install packages
+  ───────────────────────────
+  pip install Flask Flask-Cors vaderSentiment
+
+  Command 2: Start server (after installation)
+  ─────────────────────────────────────────────
+  py -3 media_bias_analyzer.py
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  WHAT YOU'LL SEE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  During installation, you'll see:
+      Collecting Flask
+      Downloading Flask-x.x.x...
+      Installing collected packages...
+      Successfully installed Flask Flask-Cors vaderSentiment
+
+  Then you can start the server! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SUMMARY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Run: pip install Flask Flask-Cors vaderSentiment
+  2. Wait for installation
+  3. Run: py -3 media_bias_analyzer.py
+  4. Server will start! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The error means Flask is not installed.
+Once you install it, everything will work! 🎉
+

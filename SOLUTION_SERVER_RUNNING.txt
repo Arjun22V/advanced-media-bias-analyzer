@@ -1,0 +1,132 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   ✅ SERVER IS RUNNING BUT STILL GETTING ERROR?             ║
+║   🔧 SOLUTION: Use HTTP Instead of Opening File Directly    ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  THE PROBLEM:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  When you open the HTML file directly (by double-clicking),
+  browsers block fetch requests for security reasons.
+  
+  This causes: "Cannot connect to server" error
+  even though the server IS running!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✅ SOLUTION: Open via HTTP Instead
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  METHOD 1: Use Built-in Frontend Route (EASIEST)
+  ────────────────────────────────────────────────
+
+  1. Make sure your server is running
+     (Look for window showing: "* Running on http://127.0.0.1:5000")
+
+  2. Open your browser
+
+  3. Type this URL in the address bar:
+     
+         http://127.0.0.1:5000/frontend
+
+  4. Press Enter
+
+  5. The frontend will load through the server
+     (No browser security issues!)
+
+  6. Upload your articles and analyze - IT WILL WORK! ✅
+
+
+  METHOD 2: Double-Click Batch File
+  ──────────────────────────────────
+
+  Double-click: OPEN_FRONTEND_VIA_SERVER.bat
+
+  This automatically opens: http://127.0.0.1:5000/frontend
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP-BY-STEP INSTRUCTIONS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  STEP 1: Verify Server is Running
+  ─────────────────────────────────
+  Check your server window. It should show:
+      * Running on http://127.0.0.1:5000
+  
+  ✅ If yes → Go to Step 2
+  ❌ If no → Start server first: py -3 media_bias_analyzer.py
+
+
+  STEP 2: Close the Old Browser Tab
+  ──────────────────────────────────
+  Close the browser tab where you opened the HTML file directly
+
+
+  STEP 3: Open via HTTP
+  ─────────────────────
+  Option A: Type in browser address bar:
+      http://127.0.0.1:5000/frontend
+  
+  Option B: Double-click: OPEN_FRONTEND_VIA_SERVER.bat
+
+
+  STEP 4: Use the System
+  ──────────────────────
+  1. Upload your articles
+  2. Click "Analyze Media Bias"
+  3. It should work now! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  QUICK TEST:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Test 1: Check server is responding
+  ───────────────────────────────────
+  Open browser: http://127.0.0.1:5000/health
+  Should see JSON data → Server is working ✅
+
+
+  Test 2: Open frontend via server
+  ────────────────────────────────
+  Open browser: http://127.0.0.1:5000/frontend
+  Should see the Media Bias Analyzer interface ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  WHY THIS HAPPENS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  When you open: file:///path/to/media_bias_frontend.html
+  → Browser blocks fetch requests (security feature)
+  
+  When you open: http://127.0.0.1:5000/frontend
+  → Same-origin policy allows requests
+  → Everything works perfectly! ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SUMMARY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ Server is running? Check the window.
+
+  ✅ Close browser tab with file:// URL
+
+  ✅ Open: http://127.0.0.1:5000/frontend
+  
+  ✅ Upload articles and analyze!
+
+  🎉 It will work now! 🎉
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The key: Don't open the HTML file directly!
+Open it through the server using the URL above! ✅
+

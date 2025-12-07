@@ -1,0 +1,102 @@
+============================================================
+  SIMPLE STEP-BY-STEP COMMANDS
+============================================================
+
+METHOD 1: SUPER EASY (Just Double-Click)
+-----------------------------------------
+Double-click this file: START_AND_OPEN.bat
+Done! Everything starts automatically.
+
+
+METHOD 2: Manual Commands (Copy & Paste)
+-----------------------------------------
+
+STEP 1: Open Command Prompt
+----------------------------
+Press: Windows Key + R
+Type: cmd
+Press: Enter
+
+
+STEP 2: Copy and Paste This Command
+------------------------------------
+cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+Press: Enter
+
+
+STEP 3: Copy and Paste This Command (First Time Only)
+------------------------------------------------------
+pip install Flask Flask-Cors vaderSentiment
+
+Press: Enter
+Wait for installation to finish
+
+
+STEP 4: Copy and Paste This Command
+------------------------------------
+py -3 media_bias_analyzer.py
+
+Press: Enter
+
+You will see:
+    * Running on http://127.0.0.1:5000
+
+KEEP THIS WINDOW OPEN!
+
+
+STEP 5: Open Web Interface
+---------------------------
+Go to your project folder and double-click:
+    media_bias_frontend.html
+
+OR
+
+Open a NEW Command Prompt and run:
+    start media_bias_frontend.html
+
+
+STEP 6: Use the System
+----------------------
+1. Upload your article files
+2. Click "Analyze Media Bias"
+3. Done!
+
+
+============================================================
+  ALL COMMANDS IN ONE PLACE (Copy Each Line)
+============================================================
+
+cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+pip install Flask Flask-Cors vaderSentiment
+
+py -3 media_bias_analyzer.py
+
+Then open media_bias_frontend.html in browser!
+
+
+============================================================
+  TROUBLESHOOTING
+============================================================
+
+If "py" doesn't work, try:
+    python media_bias_analyzer.py
+
+If packages missing:
+    pip install -r requirements.txt
+
+To check if server is running:
+    Open browser: http://127.0.0.1:5000/health
+
+
+============================================================
+  EASIEST WAY
+============================================================
+
+Just double-click: START_AND_OPEN.bat
+
+That's it! 🚀
+
+============================================================
+

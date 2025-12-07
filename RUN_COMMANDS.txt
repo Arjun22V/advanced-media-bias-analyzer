@@ -1,0 +1,116 @@
+============================================================
+  STEP-BY-STEP COMMANDS TO RUN THE PROJECT
+============================================================
+
+METHOD 1: EASIEST (Double-click batch file)
+--------------------------------------------
+Just double-click: START_AND_OPEN.bat
+That's it! Everything starts automatically.
+
+
+METHOD 2: Manual Commands
+--------------------------
+
+STEP 1: Open Command Prompt
+----------------------------
+Press Windows Key + R
+Type: cmd
+Press Enter
+
+
+STEP 2: Navigate to Project Folder
+-----------------------------------
+Copy and paste this command:
+
+    cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+
+Press Enter
+
+
+STEP 3: Install Required Packages (First Time Only)
+----------------------------------------------------
+Copy and paste this command:
+
+    pip install Flask Flask-Cors vaderSentiment
+
+Press Enter and wait for installation to complete
+
+
+STEP 4: Start the Backend Server
+---------------------------------
+Copy and paste this command:
+
+    py -3 media_bias_analyzer.py
+
+Press Enter
+
+You should see:
+    * Running on http://127.0.0.1:5000
+
+IMPORTANT: Keep this window open!
+
+
+STEP 5: Open Web Interface
+---------------------------
+Method A: Double-click media_bias_frontend.html
+Method B: Right-click → Open with → Browser
+Method C: In a NEW command prompt window, type:
+            start media_bias_frontend.html
+
+
+STEP 6: Use the System
+-----------------------
+1. Upload your article files
+2. Click "Analyze Media Bias"
+3. View the results!
+
+
+QUICK COPY-PASTE COMMANDS:
+---------------------------
+Open Command Prompt and run these one by one:
+
+    cd "C:\Users\g.laxmi narsimha\OneDrive\Desktop\koushik project"
+    
+    pip install Flask Flask-Cors vaderSentiment
+    
+    py -3 media_bias_analyzer.py
+
+
+Then open media_bias_frontend.html in your browser!
+
+
+VERIFY SERVER IS RUNNING:
+-------------------------
+Open browser and go to:
+    http://127.0.0.1:5000/health
+
+If you see JSON data → Server is running ✅
+If you see error → Server is NOT running ❌
+
+
+TROUBLESHOOTING:
+----------------
+If "py" command doesn't work, try:
+    python media_bias_analyzer.py
+    or
+    python3 media_bias_analyzer.py
+
+If packages are missing:
+    pip install -r requirements.txt
+
+
+IMPORTANT NOTES:
+----------------
+- Server MUST be running in a terminal window
+- Keep that window OPEN while using the system
+- If you close it, you'll get "Failed to fetch" error
+
+
+EASIEST WAY:
+------------
+Just double-click: START_AND_OPEN.bat
+
+Everything starts automatically! 🚀
+
+============================================================
+
